@@ -11,7 +11,7 @@ import org.springframework.stereotype.Component;
 /**
  * 知识库工具集 —— MCP 工具的"业务侧"实现。
  *
- * <p>★★ 和旧版最大的区别（面试可以讲的一段）★★
+ * <p>★★ 与手写 MCP 实现的最大区别 ★★
  * 旧版要手写三样东西：工具清单（JSON Schema）、tools/call 分发分支、JSON-RPC 响应包装。
  * 现在只需要写一个普通 Spring Bean 的方法 + {@code @Tool} 注解：
  * <ol>
